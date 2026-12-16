@@ -522,6 +522,10 @@ If you wish to disable this, you can do so by removing the initializer in your `
 </provider>
 ```
 
+## ⭐ Star History
+
+[![Star History Chart](https://stats-github.ever.works/svg?repos=googlemaps/android-maps-compose&type=Date)](https://stats-github.ever.works/#googlemaps/android-maps-compose&Date)
+
 ## Contributing
 
 Contributions are welcome and encouraged! If you'd like to contribute, send us a [pull request] and refer to our [code of conduct] and [contributing guide].
